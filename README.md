@@ -1,1 +1,1 @@
-发布banetask的最新SDK.
+发布banetask的最新安装包.
